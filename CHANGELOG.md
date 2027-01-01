@@ -1,5 +1,5 @@
-# Änderungen
+# Changelog
 
 ## 2.4
 
-- erster Eintrag auf GitHub (01.01.2027)
+- First entry on GitHub (1 January 2027)
