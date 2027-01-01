@@ -1,0 +1,14 @@
+# Signaturschlüssel und Zugangsdaten
+*.jks
+*.keystore
+*.p12
+*.pem
+key.properties
+.env
+
+# Build und lokale Dateien
+build/
+.gradle/
+local.properties
+*.log
+.idea/
